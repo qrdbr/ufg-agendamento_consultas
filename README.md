@@ -14,7 +14,7 @@ O repositório está organizado em duas áreas principais:
 
 ## Histórico de etapas
 - Etapa 1 - Identificação dos Riscos: concluída.
-- Etapa 2 - Análise dos Riscos: não iniciada.
+- Etapa 2 - Análise dos Riscos: concluída.
 - Etapa 3 - Definição de Estratégia de Respostas: não iniciada.
 - Etapa 4 - Comunicação para Stakeholders: não iniciada.
 - Etapa 5 - Entrega da Atividade: não iniciada.
