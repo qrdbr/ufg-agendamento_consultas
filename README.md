@@ -17,4 +17,4 @@ O repositório está organizado em duas áreas principais:
 - Etapa 2 - Análise dos Riscos: concluída.
 - Etapa 3 - Definição de Estratégia de Respostas: concluída.
 - Etapa 4 - Comunicação para Stakeholders: concluída.
-- Etapa 5 - Entrega da Atividade: não iniciada.
+- Etapa 5 - Entrega da Atividade: concluída.
